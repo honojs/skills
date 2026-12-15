@@ -14,6 +14,13 @@ Agent Skills for developing applications with [Hono](https://hono.dev). Currentl
 /plugin install hono@hono
 ```
 
+### Codex
+
+```bash
+codex plugin marketplace add honojs/skills
+codex plugin add hono@hono
+```
+
 ### skills.sh
 
 ```bash
