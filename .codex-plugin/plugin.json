@@ -1,0 +1,5 @@
+{
+  "name": "hono",
+  "description": "Develop Hono apps with API references, request testing, JSX and deployment guidance.",
+  "skills": "./skills/"
+}
