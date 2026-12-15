@@ -14,6 +14,12 @@ Agent Skills for developing applications with [Hono](https://hono.dev). Currentl
 /plugin install hono@hono
 ```
 
+### Antigravity
+
+```bash
+agy plugin install https://github.com/honojs/skills
+```
+
 ### skills.sh
 
 ```bash
