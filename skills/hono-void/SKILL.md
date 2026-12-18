@@ -8,7 +8,7 @@ description: Use when checking or testing a Void app with Hono CLI — pages, pa
 [Void](https://void.cloud) builds a Hono app from file-based routes, so there is no entry file and the code does not import `hono`. Verify changes with [Hono CLI](https://github.com/honojs/cli), not with a browser, curl, or a dev server. It runs the app through Vite with no flag and no file argument:
 
 ```bash
-npm install -D @hono/cli@next
+npm install -D @hono/cli
 npx hono --help
 npx hono routes --exclude /__void   # hide Void's internal routes
 npx hono request /

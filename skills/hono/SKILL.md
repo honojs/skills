@@ -19,14 +19,12 @@ curl -H "Accept: text/markdown" https://hono.dev/docs/helpers/cookie
 
 Verify with [Hono CLI](https://github.com/honojs/cli), not with throwaway scripts or a dev server. It is a dev dependency (projects from `create-hono` already have it), loads the app in-process with `app.request()`, and prints JSON. Install it if missing, then read its help:
 
-<!-- TODO at the 1.0 release: change @hono/cli@next to @hono/cli -->
-
 ```bash
-npm install -D @hono/cli@next
+npm install -D @hono/cli
 npx hono --help
 ```
 
-Follow the note at the top. It explains the JSON output contract and the workflow. `npx hono <command> --help` has examples and notes for each command (`routes`, `request`, `batch`, `snapshot`, `benchmark`, `ssg`, `init`).
+Follow the note at the top. It explains the JSON output contract and the workflow. `npx hono <command> --help` has examples and notes for each command (`routes`, `request`, `batch`, `browse`, `snapshot`, `diff`, `benchmark`, `ssg`, `init`, `agent-init`).
 
 <!-- TODO at the Hono v5 GA: change `npm create hono@next` to `npm create hono@latest` here and in hono-jsx -->
 
